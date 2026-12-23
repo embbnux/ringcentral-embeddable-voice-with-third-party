@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-<script>
+<!-- <script>
   // Add widget
   (function() {
     var rcs = document.createElement("script");
@@ -9,7 +9,10 @@
     var rcs0 = document.getElementsByTagName("script")[0];
     rcs0.parentNode.insertBefore(rcs, rcs0);
   })();
-</script>
+</script> -->
+  <iframe id="rc-widget-adapter-frame" width="300" height="500"
+  allow="microphone; autoplay; speaker-selection"
+  src="https://apps.ringcentral.com/integration/ringcentral-embeddable/latest/app.html"></iframe>
 <script>
   console.log("[RingCentral App] Override is active!");
   function registerService() {
